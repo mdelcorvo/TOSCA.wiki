@@ -1,2 +1,2 @@
 # TOSCA workflow
-img/dag_tosca.png
+![](img/dag_tosca.png)
