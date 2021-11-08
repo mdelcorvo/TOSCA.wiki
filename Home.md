@@ -15,3 +15,4 @@ To use the TOSCA workflow on your own data, follow the steps outlined below care
 git clone https://github.com/mdelcorvo/TOSCA.git
 cd TOSCA
 ```
+2. [Prepare the input files](https://github.com/mdelcorvo/TOSCA/wiki/Prepare-the-input-files) 
