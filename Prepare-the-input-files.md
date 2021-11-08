@@ -1,6 +1,6 @@
 Users are required to provide two types of input files for running the **TOSCA** workflow:
 
-1. **metadata file**  – a _tab-delimited_  text  file  listing  the  name  of  the  samples,  the  sequencing  technology  and  the paths to raw FASTQ data
+1. **metadata file**  – a _tab-delimited_  text  file  listing  the  name  of  the  tumor samples,  the  sequencing  technology  and  the paths to raw FASTQ data
 
 | sample        | platform      |fq1     |fq2    |
 | ------------- |:-------------:| :-----:|:-----:|
@@ -17,10 +17,11 @@ The configuration file (`config/config.yaml`) contains all the paths to input, o
 The following details, parameters and paths have to be adjusted for your specific experiment:
 
 1. Information about the experiment:
-* Path to **metafile**: Specify the path to the metadata file with **RAW TUMOR** samples in the requested line (`meta:` ).
-* Path to **output**:   Specify the directory where to store all files in the requested line (`output:` ).
+* Path to **metafile**: specify the path to the metadata file described above with **RAW TUMOR** samples in the requested line (`meta:` ).
+* Path to **output directory**:   specify the directory where to store all files in the requested line (`output:` ).
+* **ncores**: sets the maximal number of cores to use for the tools that support multi-threading (e.g., FastQC, Trimmomatic, BWA, Mosdepth). Note that this is separate to the total number of cores that snakemake uses (via --cores argument); see Running the analysis for more details.
 
 **OPTIONAL**
-* Path to **metafile**: Specify the path to the additional metadata file with **RAW NORMAL** samples in the requested line (`meta_N:` ).
-* Path to **output**:   Specify the directory where to store all files resulting from `PureCN R package` analysis  for  tumor  purity  and  ploidy  estimation in the requested line (`normDB:` ).
+* Path to **normal metafile**: specify the path to the additional metadata file with **RAW NORMAL** samples in the requested line (`meta_N:` ).
+* Path to **normal output directory**:   specify the directory where to store all files resulting from `PureCN R package` analysis  for  tumor  purity  and  ploidy  estimation in the requested line (`normDB:` ).
 
