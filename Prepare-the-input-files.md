@@ -8,13 +8,13 @@ Users are required to provide two types of input files for running the **TOSCA**
 | Sample2       | ILLUMINA      | data/S2_1.fastq.gz |data/S2_2.fastq.gz |
 | Sample3       | ILLUMINA      | data/S3_1.fastq.gz |data/S3_2.fastq.gz |
 
- _OPTIONAL_  **NORMAL metadata file**  – a _tab-delimited_  text  file  listing  the  name  of  the  normal samples,  the  sequencing  technology  and  the paths to raw FASTQ data
+ _OPTIONAL_  **Nornal metadata file**  – a _tab-delimited_  text  file  listing  the  name  of  the  normal samples,  the  sequencing  technology  and  the paths to raw FASTQ data
 
 | id            | platform      |fq1     |fq2    |
 | ------------- |:-------------:| :-----:|:-----:|
-| Sample1       | ILLUMINA      | data/N1_1.fastq.gz |data/N1_2.fastq.gz |
-| Sample2       | ILLUMINA      | data/N2_1.fastq.gz |data/N2_2.fastq.gz |
-| Sample3       | ILLUMINA      | data/N3_1.fastq.gz |data/N3_2.fastq.gz |
+| Normal1       | ILLUMINA      | data/N1_1.fastq.gz |data/N1_2.fastq.gz |
+| Normal2       | ILLUMINA      | data/N2_1.fastq.gz |data/N2_2.fastq.gz |
+| Normal3       | ILLUMINA      | data/N3_1.fastq.gz |data/N3_2.fastq.gz |
 
 2. **configuration file**
 
