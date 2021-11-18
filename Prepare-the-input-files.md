@@ -29,7 +29,6 @@ The following details, parameters and paths have to be adjusted for your specifi
 * Path to **output directory**:   specify the directory where to store all files in the requested line (`output:` ).
 * **ncores**: sets the maximal number of cores to use for the tools that support multi-threading (e.g., FastQC, Trimmomatic, BWA, Mosdepth). Note that this is separate to the total number of cores that snakemake uses (via --cores argument); see Running the analysis for more details.
 
-**OPTIONAL**
-* Path to **normal metafile**: specify the path to the additional metadata file with **RAW NORMAL** samples in the requested line (`meta_N:` ).
-* Path to **normal output directory**:   specify the directory where to store all files resulting from `PureCN R package` analysis  for  tumor  purity  and  ploidy  estimation in the requested line (`normDB:` ).
+2. Reference annotation details: Specify the source of your reference files. Please be consistent with build and release versions and fill in:
+* `build`: Genome build (`GRCh38 or GRCh37`)
 
