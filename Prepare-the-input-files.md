@@ -31,4 +31,7 @@ The following details, parameters and paths have to be adjusted for your specifi
 
 2. Reference annotation details: Specify the source of your reference files. Please be consistent with build and release versions and fill in:
 * `build`: Genome build (`GRCh38 or GRCh37`)
+* `snpEff` annotation build
 
+3.BED file with targeted primary regions (_OPTIONAL_ BED file containing baits coordinates for PureCN tumor purity / ploidy estimation)
+ 
