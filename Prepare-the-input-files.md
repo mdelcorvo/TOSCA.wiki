@@ -35,3 +35,8 @@ The following details, parameters and paths have to be adjusted for your specifi
 * `snpEff` annotation build
 
 3. BED file with `targeted primary regions` (_OPTIONAL_ BED file containing `baits coordinates` for PureCN tumor purity / ploidy estimation)
+
+4. Information about the experiment:
+* `min_depth`: Minimum read depth to call a variant (100-250x suggested)
+* `vaf`: Minimum variant allele frequency (5% suggested)
+
