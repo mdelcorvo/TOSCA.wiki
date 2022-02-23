@@ -6,7 +6,7 @@ Oval shapes are referred to data (input and intermediate files) while rectangles
 
 # Requirements
 TOSCA requires snakemake and (optionally but recommended) conda. See the [snakemake manual](https://snakemake.readthedocs.io/en/stable/getting_started/installation.html) and the [conda](https://docs.conda.io/projects/conda/en/latest/user-guide/install/linux.html) user guide for help with the installation.
-We suggest to install conda first and then use it to install Snakemake with the following command: `conda install -c conda-forge -c bioconda snakemake=6.10.0 snakemake-wrapper-utils mamba`
+We suggest to install conda first and then use it to install Snakemake with the following command: `conda install -c conda-forge -c bioconda snakemake snakemake-wrapper-utils mamba`
 
 # Using the TOSCA workflow
 To use the TOSCA workflow on your own data, follow the steps outlined below carefully.
